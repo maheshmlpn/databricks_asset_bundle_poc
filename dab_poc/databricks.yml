@@ -31,7 +31,7 @@ targets:
       host: https://dbc-02e66b1c-3351.cloud.databricks.com?w=7474658847329764
     variables:
       catalog: uc_demo
-      schema: dev
+      schema: employee_db
   prod:
     mode: production
     workspace:
