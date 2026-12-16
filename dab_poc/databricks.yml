@@ -7,6 +7,10 @@ bundle:
 include:
   - resources/*.yml
 
+sync:
+  exclude:
+    - src/dab_poc/**
+
 artifacts:
   python_artifact:
     type: whl
