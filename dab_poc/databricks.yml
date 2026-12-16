@@ -29,7 +29,7 @@ targets:
     mode: development
     default: true
     workspace:
-      root_path: ~/Workspace/.bundle/${bundle.name}/${bundle.target}
+      root_path: /Workspace/.bundle/${bundle.name}/${bundle.target}
     variables:
       catalog: uc_demo
       schema: employee_db
