@@ -18,7 +18,8 @@ jobs:
         uses: databricks/setup-cli@main
 
       - name: Deploy bundle
+        working-directory: dab_poc
         env:
           DATABRICKS_HOST: ${{ secrets.DATABRICKS_HOST }}
           DATABRICKS_TOKEN: ${{ secrets.DATABRICKS_TOKEN }}
-        run: databricks -c dab_poc bundle deploy --target dev
+        run: databricks bundle deploy --target dev
