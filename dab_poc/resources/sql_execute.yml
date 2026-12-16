@@ -20,7 +20,7 @@ resources:
           sql_task:
             warehouse_id: ${var.warehouse_id}
             file:
-              path: ./src/sql/schema/schema_create.sql
+              path: ../src/sql/schema/schema_create.sql
         
         - task_key: create_department_table
           depends_on:
@@ -28,7 +28,7 @@ resources:
           sql_task:
             warehouse_id: ${var.warehouse_id}
             file:
-              path: ./src/sql/tables/department.sql
+              path: ../src/sql/tables/department.sql
 
         - task_key: create_emp_table
           depends_on:
@@ -36,7 +36,7 @@ resources:
           sql_task:
             warehouse_id: ${var.warehouse_id}
             file:
-              path: ./src/sql/tables/employee.sql
+              path: ../src/sql/tables/employee.sql
 
         - task_key: create_department_employees_table
           depends_on:
@@ -44,4 +44,4 @@ resources:
           sql_task:
             warehouse_id: ${var.warehouse_id}
             file:
-              path: ./src/sql/tables/silver_dept_emp_count.sql
+              path: ../src/sql/tables/silver_dept_emp_count.sql
