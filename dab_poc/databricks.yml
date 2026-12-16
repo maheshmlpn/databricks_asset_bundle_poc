@@ -29,7 +29,6 @@ targets:
     mode: development
     default: true
     workspace:
-      host: ${var.DATABRICKS_HOST}
       root_path: ~/Workspace/.bundle/${bundle.name}/${bundle.target}
     variables:
       catalog: uc_demo
@@ -37,7 +36,6 @@ targets:
   prod:
     mode: production
     workspace:
-      host: ${var.DATABRICKS_HOST}
       # We explicitly deploy to /Workspace/Users/maheshmlpn@gmail.com to make sure we only have a single copy.
       root_path: /Workspace/.bundle/${bundle.name}/${bundle.target}
     variables:
