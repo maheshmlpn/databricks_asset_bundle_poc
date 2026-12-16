@@ -1,0 +1,47 @@
+# A sample job for dab_poc.
+
+resources:
+  jobs:
+    sql_execute:
+      name: sql_execute
+
+      #email_notifications:
+      #  on_failure:
+      #    - your_email@example.com
+
+      parameters:
+        - name: catalog
+          default: ${var.catalog}
+        - name: schema
+          default: ${var.schema}
+
+      tasks:
+        - task_key: create_schema
+          sql_task:
+            warehouse_id: ${var.warehouse_id}
+            file:
+              path: ./src/sql/schema/schema_create.sql
+        
+        - task_key: create_department_table
+          depends_on:
+            - task_key: create_schema
+          sql_task:
+            warehouse_id: ${var.warehouse_id}
+            file:
+              path: ./src/sql/tables/department.sql
+
+        - task_key: create_emp_table
+          depends_on:
+            - task_key: create_schema
+          sql_task:
+            warehouse_id: ${var.warehouse_id}
+            file:
+              path: ./src/sql/tables/employee.sql
+
+        - task_key: create_department_employees_table
+          depends_on:
+            - task_key: create_schema
+          sql_task:
+            warehouse_id: ${var.warehouse_id}
+            file:
+              path: ./src/sql/tables/silver_dept_emp_count.sql

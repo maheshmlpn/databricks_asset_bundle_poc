@@ -1,0 +1,3 @@
+USE CATALOG IDENTIFIER(:catalog);
+CREATE SCHEMA IF NOT EXISTS IDENTIFIER(:catalog || '.' || :schema);
+USE SCHEMA IDENTIFIER(:schema);

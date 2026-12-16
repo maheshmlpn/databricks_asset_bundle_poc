@@ -1,0 +1,7 @@
+USE CATALOG IDENTIFIER(:catalog);
+USE SCHEMA IDENTIFIER(:schema);
+
+CREATE TABLE IF NOT EXISTS department (
+  dept_id INT,
+  dept_name STRING
+) USING DELTA;
