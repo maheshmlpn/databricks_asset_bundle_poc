@@ -33,6 +33,12 @@ If you're developing with an IDE, dependencies for this project should be instal
 The Databricks workspace and IDE extensions provide a graphical interface for working
 with this project. It's also possible to interact with it directly using the CLI:
 
+
+DATABRICKS_HOST
+DATABRICKS_CLIENT_ID
+DATABRICKS_CLIENT_SECRET
+
+
 1. Authenticate to your Databricks workspace, if you have not done so already:
     ```
     $ databricks configure
