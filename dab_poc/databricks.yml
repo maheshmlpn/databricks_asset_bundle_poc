@@ -29,7 +29,7 @@ targets:
     default: true
     workspace:
       host: https://dbc-02e66b1c-3351.cloud.databricks.com?w=7474658847329764
-      root_path: /Workspace/${bundle.name}/${bundle.target}
+      root_path: ~/Workspace/${bundle.name}/${bundle.target}
     variables:
       catalog: uc_demo
       schema: employee_db
